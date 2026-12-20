@@ -25,6 +25,7 @@ export const people: People = {
       role: "Undergraduate Researcher",
       classYear: "HMC '27",
       linkedIn: "https://www.linkedin.com/in/selina-yao-2336ba2b4/",
+      photo: asset("/images/people/selina-yao.jpg"),
     },
     {
       slug: "hua-yuan",
@@ -46,6 +47,7 @@ export const people: People = {
       role: "Undergraduate Researcher",
       classYear: "HMC '28",
       linkedIn: "https://www.linkedin.com/in/silas-brock-553b21397/",
+      photo: asset("/images/people/silas-brock.jpg"),
     },
     {
       slug: "erika-drisko",
@@ -61,6 +63,27 @@ export const people: People = {
       classYear: "HMC '29",
       linkedIn: "https://www.linkedin.com/in/yiqi-yao-michael/",
       photo: asset("/images/people/michael-yao.jpg"),
+    },
+    {
+      slug: "helios-hong",
+      name: "Helios Hong",
+      role: "Undergraduate Researcher",
+      classYear: "HMC '29",
+      photo: asset("/images/people/helios-hong.jpg"),
+    },
+    {
+      slug: "evie-gong",
+      name: "Evie Gong",
+      role: "Undergraduate Researcher",
+      classYear: "HMC '30",
+      photo: asset("/images/people/evie-gong.jpg"),
+    },
+    {
+      slug: "kai-tse",
+      name: "Kai Tse",
+      role: "Undergraduate Researcher",
+      classYear: "HMC '30",
+      photo: asset("/images/people/kai-tse.jpg"),
     },
     {
       slug: "justin-dong",
@@ -166,6 +189,12 @@ export const people: People = {
         role: "Undergraduate Alum",
         classYear: "HMC '28",
         linkedIn: "https://www.linkedin.com/in/bahadir-adil-19a179323",
+      },
+      {
+        slug: "james-zhu",
+        name: "James Zhu",
+        role: "Undergraduate Alum",
+        classYear: "Pomona '28",
       },
       {
         slug: "phoebe-rosa-virginia",
