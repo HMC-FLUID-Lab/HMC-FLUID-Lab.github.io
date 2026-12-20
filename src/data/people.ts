@@ -65,6 +65,14 @@ export const people: People = {
       photo: asset("/images/people/michael-yao.jpg"),
     },
     {
+      slug: "justin-dong",
+      name: "Justin Dong",
+      role: "Undergraduate Researcher",
+      classYear: "HMC '29",
+      linkedIn: "https://www.linkedin.com/in/justine-dong-a7619a382/",
+      photo: asset("/images/people/justin-dong.jpg"),
+    },
+    {
       slug: "helios-hong",
       name: "Helios Hong",
       role: "Undergraduate Researcher",
@@ -84,13 +92,6 @@ export const people: People = {
       role: "Undergraduate Researcher",
       classYear: "HMC '30",
       photo: asset("/images/people/kai-tse.jpg"),
-    },
-    {
-      slug: "justin-dong",
-      name: "Justin Dong",
-      role: "Undergraduate Researcher",
-      linkedIn: "https://www.linkedin.com/in/justine-dong-a7619a382/",
-      photo: asset("/images/people/justin-dong.jpg"),
     },
     {
       slug: "alyssa-hill",
